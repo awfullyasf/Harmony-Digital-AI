@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Edukasi Moderasi | Harmony Digital</title>
+    <meta name="description" content="Harmony Digital: platform edukasi interaktif moderasi beragama di era digital.">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="../assets/css/style.css">
+    <link rel="stylesheet" href="../assets/css/extra.css">
+    <link rel="stylesheet" href="../assets/css/responsive.css">
+    <link rel="stylesheet" href="../assets/css/animations.css">
+    <noscript><style>.loader{display:none} body{opacity:1} .reveal{opacity:1;transform:none}</style></noscript>
+    <link rel="stylesheet" href="../assets/css/esports.css">
+    <link rel="stylesheet" href="../assets/css/mobile-nav.css">
+</head>
+<body data-root="../">
+    <div class="loader" id="loader" role="status" aria-label="Memuat"><div class="l-mark"><i class="fa-solid fa-leaf text-accent"></i></div><div class="logo">Harmony<span>Digital</span></div><div class="l-bar"><i></i></div></div>
+    <div class="blob blob-1"></div>
+    <div class="blob blob-2"></div>
+
+    <nav class="navbar glass" aria-label="Navigasi utama">
+        <a class="logo" href="../index.html"><i class="fa-solid fa-leaf text-accent"></i> Harmony<span>Digital</span></a>
+        <ul class="nav-links">
+            <li><a href="../index.html">Beranda</a></li>
+            <li><a href="edukasi.html" class="active">Edukasi</a></li>
+            <li><a href="quiz.html">Kuis</a></li>
+            <li><a href="cek-fakta.html">Cek Fakta</a></li>
+            <li><a href="simulasi.html">Simulasi</a></li>
+            <li><a href="misi.html">Misi</a></li>
+            <li><a href="tantangan.html">Tantangan</a></li>
+            <li><a href="dashboard.html">Dashboard</a></li>
+            <li><a href="aspirasi.html">Aspirasi</a></li>
+        </ul>
+        <div class="hamburger" id="hamburger" role="button" tabindex="0" aria-label="Menu" aria-expanded="false"><i class="fa-solid fa-bars"></i></div>
+    </nav>
+
+    <main class="container py-5">
+        <div class="flex-between mb-4 flex-wrap gap-2 reveal">
+            <div style="max-width:700px"><h1 class="mb-1 text-accent"><i class="fa-solid fa-book-open-reader"></i> Ensiklopedia Moderasi</h1>
+            <p class="subtitle">Memahami jalan tengah (Wasathiyah) untuk merawat harmoni Indonesia di tengah derasnya arus informasi.</p></div>
+            <button id="btn-speak" class="btn btn-outline" style="border-radius:30px"><i class="fa-solid fa-volume-high"></i> Bacakan Materi</button>
+        </div>
+
+        <section class="glass p-4 mb-4 reveal">
+            <h2 class="text-secondary mb-2"><i class="fa-solid fa-layer-group"></i> Perpustakaan Materi</h2>
+            <div class="flex-between flex-wrap gap-2 mb-1"><small id="lib-count" class="text-muted"></small></div>
+            <div class="bar-track mb-3"><i id="lib-bar" style="width:0"></i></div>
+            <div class="glass-dark rec-box" id="lib-rec" style="border-radius:12px"></div>
+            <div class="lib-tools"><input id="lib-search" class="search-in" type="search" placeholder="Cari materi..." aria-label="Cari materi"></div>
+            <div id="lib-cats"></div>
+            <div id="lib-list" class="grid-container"></div>
+        </section>
+
+        <div id="materi-statis">
+        <section class="content-section glass mb-4 p-5 reveal">
+            <h2 class="mb-3 text-secondary"><i class="fa-solid fa-scale-balanced"></i> Apa itu Moderasi Beragama?</h2>
+            <p>Moderasi beragama bukanlah upaya memoderasi atau mengkompromikan ajaran agama itu sendiri, melainkan memoderasi <strong>cara kita beragama</strong>. Ini adalah sikap mengambil jalan tengah (<em>wasathiyah</em>) agar tidak jatuh pada titik ekstrem, baik ekstrem kanan (terlalu kaku/radikal) maupun ekstrem kiri (terlalu bebas/liberal).</p>
+            <div class="glass-dark p-4 mt-3" style="border-left:4px solid var(--accent); border-radius:0 8px 8px 0;">
+                <h4 class="mb-2"><i class="fa-solid fa-triangle-exclamation text-warning"></i> Urgensi di Era Digital</h4>
+                <p>Algoritma media sosial sering menjebak kita dalam <em>Filter Bubble</em> dan <em>Echo Chamber</em>. Kita hanya melihat pendapat yang sama dengan kita, sehingga mudah merasa paling benar dan menyesatkan orang lain. Moderasi beragama menjadi "vaksin" anti-hoaks dan anti-kebencian di dunia maya.</p>
+            </div>
+        </section>
+
+        <h2 class="text-center mb-4 mt-5 reveal"><i class="fa-solid fa-layer-group text-secondary"></i> 4 Pilar Indikator Moderasi</h2>
+        <div class="grid-container mb-5">
+            <div class="card glass interactive-card reveal"><div class="text-center mb-3"><i class="fa-solid fa-flag text-danger" style="font-size:3rem"></i></div><h3 class="text-center text-secondary">Komitmen Kebangsaan</h3><p class="mt-2 text-sm">Penerimaan penuh terhadap prinsip berbangsa dalam UUD 1945, Pancasila, dan regulasi di bawahnya.</p><div class="digital-context glass-dark mt-3 p-2"><strong><i class="fa-solid fa-wifi"></i> Konteks Digital:</strong> Menangkal narasi yang merongrong ideologi negara di media sosial.</div></div>
+            <div class="card glass interactive-card reveal"><div class="text-center mb-3"><i class="fa-solid fa-handshake-angle text-success" style="font-size:3rem"></i></div><h3 class="text-center text-secondary">Toleransi</h3><p class="mt-2 text-sm">Menghormati perbedaan, memberi ruang bagi orang lain untuk berkeyakinan dan menyampaikan pendapat.</p><div class="digital-context glass-dark mt-3 p-2"><strong><i class="fa-solid fa-wifi"></i> Konteks Digital:</strong> Berkomentar santun dan tidak terpancing <em>flaming</em> (perang komentar).</div></div>
+            <div class="card glass interactive-card reveal"><div class="text-center mb-3"><i class="fa-solid fa-shield-heart text-accent" style="font-size:3rem"></i></div><h3 class="text-center text-secondary">Anti-Kekerasan</h3><p class="mt-2 text-sm">Menolak cara kekerasan, fisik maupun verbal, dalam mengusung perubahan atau membela keyakinan.</p><div class="digital-context glass-dark mt-3 p-2"><strong><i class="fa-solid fa-wifi"></i> Konteks Digital:</strong> Menolak <em>cyberbullying</em>, doxing, atau ancaman lewat DM.</div></div>
+            <div class="card glass interactive-card reveal"><div class="text-center mb-3"><i class="fa-solid fa-masks-theater text-warning" style="font-size:3rem"></i></div><h3 class="text-center text-secondary">Akomodatif Budaya</h3><p class="mt-2 text-sm">Sikap beragama yang ramah terhadap budaya dan kearifan lokal selama tidak bertentangan dengan ajaran pokok.</p><div class="digital-context glass-dark mt-3 p-2"><strong><i class="fa-solid fa-wifi"></i> Konteks Digital:</strong> Mempromosikan keragaman budaya Nusantara lewat konten kreatif.</div></div>
+        </div>
+
+        <section class="faq-section glass p-5 reveal mb-5">
+            <h2 class="mb-4 text-center text-accent"><i class="fa-solid fa-circle-question"></i> Tanya Jawab (FAQ)</h2>
+            <div class="accordion">
+                <div class="accordion-item glass-dark mb-2 p-3" style="border-radius:8px;cursor:pointer"><div class="accordion-header flex-between"><strong>Apakah moderasi beragama berarti mencampuradukkan agama?</strong><i class="fa-solid fa-chevron-down text-accent"></i></div><div class="accordion-content mt-2 hidden text-muted">Tentu tidak. Toleransi dan moderasi berarti saling menghargai batas keyakinan masing-masing tanpa mencampuradukkan ritual ibadah (sinkretisme). "Bagimu agamamu, bagiku agamaku."</div></div>
+                <div class="accordion-item glass-dark mb-2 p-3" style="border-radius:8px;cursor:pointer"><div class="accordion-header flex-between"><strong>Bagaimana jika ada yang menghina agama saya di internet?</strong><i class="fa-solid fa-chevron-down text-accent"></i></div><div class="accordion-content mt-2 hidden text-muted">Gunakan fitur pelaporan platform, kumpulkan bukti (tangkapan layar), dan lapor ke pihak berwenang jika masuk ranah hukum. Jangan membalas dengan hinaan karena itu melanggar prinsip anti-kekerasan verbal.</div></div>
+                <div class="accordion-item glass-dark p-3" style="border-radius:8px;cursor:pointer"><div class="accordion-header flex-between"><strong>Apa peran pemuda / Gen Z dalam hal ini?</strong><i class="fa-solid fa-chevron-down text-accent"></i></div><div class="accordion-content mt-2 hidden text-muted">Gen Z adalah <em>digital native</em>. Jadilah agen perubahan dengan membuat konten positif, melakukan cek fakta, dan menciptakan tren yang merangkul keberagaman.</div></div>
+            </div>
+        </section>
+        </div>
+    </main>
+
+    <div class="hd-modal" id="reader" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="rd-title">
+        <div class="panel">
+            <div class="panel-head"><div><span class="cat-pill" id="rd-cat"></span><h2 id="rd-title" class="mt-1"></h2></div><button class="x-btn" id="rd-close" aria-label="Tutup"><i class="fa-solid fa-xmark"></i></button></div>
+            <div class="panel-bar"><i id="rd-bar"></i></div>
+            <div class="panel-body" id="rd-scroll"><div id="rd-body"></div></div>
+            <div class="panel-foot"><i class="fa-solid fa-circle-check done-burst" id="rd-ok"></i><button class="btn btn-primary" id="rd-done"></button></div>
+        </div>
+    </div>
+
+    <footer class="glass site-foot">
+        <div class="foot-grid">
+            <div><div class="logo"><i class="fa-solid fa-leaf text-accent"></i> Harmony<span>Digital</span></div><p class="text-muted text-sm mt-1" style="max-width:340px">Platform edukasi interaktif untuk merawat keberagaman dan moderasi beragama di ruang digital. Semua data tersimpan di browser Anda.</p></div>
+            <div><strong>Belajar</strong>
+<a href="../index.html">Beranda</a>
+<a href="edukasi.html">Edukasi</a>
+<a href="quiz.html">Kuis</a>
+<a href="cek-fakta.html">Cek Fakta</a>
+<a href="simulasi.html">Simulasi</a></div>
+            <div><strong>Bermain dan Pantau</strong>
+<a href="misi.html">Misi</a>
+<a href="tantangan.html">Tantangan</a>
+<a href="dashboard.html">Dashboard</a>
+<a href="aspirasi.html">Aspirasi</a></div>
+        </div>
+        <p class="foot-bottom">&copy; 2026 Harmony Digital. Edukasi Moderasi Beragama. Asisten Harmoni memakai AI Claude (opsional) dengan cadangan lokal.</p>
+    </footer>
+    <script src="../assets/js/data.js"></script>
+    <script src="../assets/js/main.js"></script>
+    <script src="../assets/js/edukasi.js"></script>
+    <script src="../assets/js/ai.js"></script>
+    <script src="../assets/js/fx.js"></script>
+    <script src="../assets/js/chatbot.js"></script>
+    <script src="../assets/js/esports.js"></script>
+    <script src="../assets/js/mobile-nav.js"></script>
+</body>
+</html>

@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Misi Harmoni | Harmony Digital</title>
+    <meta name="description" content="Harmony Digital: platform edukasi interaktif moderasi beragama di era digital.">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="../assets/css/style.css">
+    <link rel="stylesheet" href="../assets/css/extra.css">
+    <link rel="stylesheet" href="../assets/css/responsive.css">
+    <link rel="stylesheet" href="../assets/css/animations.css">
+    <noscript><style>.loader{display:none} body{opacity:1} .reveal{opacity:1;transform:none}</style></noscript>
+    <link rel="stylesheet" href="../assets/css/esports.css">
+    <link rel="stylesheet" href="../assets/css/mobile-nav.css">
+</head>
+<body data-root="../">
+    <div class="loader" id="loader" role="status" aria-label="Memuat"><div class="l-mark"><i class="fa-solid fa-leaf text-accent"></i></div><div class="logo">Harmony<span>Digital</span></div><div class="l-bar"><i></i></div></div>
+    <div class="blob blob-1"></div>
+    <div class="blob blob-2"></div>
+
+    <nav class="navbar glass" aria-label="Navigasi utama">
+        <a class="logo" href="../index.html"><i class="fa-solid fa-leaf text-accent"></i> Harmony<span>Digital</span></a>
+        <ul class="nav-links">
+            <li><a href="../index.html">Beranda</a></li>
+            <li><a href="edukasi.html">Edukasi</a></li>
+            <li><a href="quiz.html">Kuis</a></li>
+            <li><a href="cek-fakta.html">Cek Fakta</a></li>
+            <li><a href="simulasi.html">Simulasi</a></li>
+            <li><a href="misi.html" class="active">Misi</a></li>
+            <li><a href="tantangan.html">Tantangan</a></li>
+            <li><a href="dashboard.html">Dashboard</a></li>
+            <li><a href="aspirasi.html">Aspirasi</a></li>
+        </ul>
+        <div class="hamburger" id="hamburger" role="button" tabindex="0" aria-label="Menu" aria-expanded="false"><i class="fa-solid fa-bars"></i></div>
+    </nav>
+
+    <main class="container py-5">
+        <div class="text-center mb-4 reveal"><h1 class="text-accent"><i class="fa-solid fa-dove"></i> Misi Harmoni</h1>
+        <p class="subtitle mt-2">Lima misi di kehidupan digital dengan tingkat kesulitan bertahap. Pilih tindakan, lihat konsekuensinya, dan pelajari alasannya.</p></div>
+
+        <div id="misi-intro" class="glass card p-5 mx-auto" style="max-width:900px">
+            <div id="misi-intro-list" class="mission-list mb-3"></div>
+            <p id="misi-done" class="text-muted text-sm mb-3"></p>
+            <div class="text-center"><button id="misi-start" class="btn btn-primary pulse-btn"><i class="fa-solid fa-play"></i> Mulai Misi</button></div>
+        </div>
+
+        <div id="misi-game" class="glass card p-5 mx-auto hidden" style="max-width:820px">
+            <div class="flex-between mb-2"><strong id="misi-count" class="text-accent"></strong><span id="misi-level" class="lvl-pill"></span></div>
+            <div class="bar-track mb-3"><i id="misi-progress" style="width:0"></i></div>
+            <div id="misi-card" class="glass-dark p-4" style="border-radius:14px;transition:box-shadow .4s">
+                <h2 id="misi-title" class="mb-2"></h2><p id="misi-setting" class="text-muted mb-3" style="line-height:1.7"></p>
+                <div id="misi-choices"></div><div id="misi-feedback" class="hidden" aria-live="polite"></div>
+            </div>
+        </div>
+
+        <div id="misi-result" class="glass card p-5 mx-auto text-center hidden" style="max-width:820px">
+            <h2><i class="fa-solid fa-flag-checkered text-warning"></i> Hasil Akhir Misi</h2>
+            <div id="misi-ring" class="my-3"></div><h3 id="misi-grade" class="text-accent"></h3><p id="misi-grade-text" class="text-muted"></p><p id="misi-xp" class="text-warning text-sm mt-1"></p>
+            <div id="misi-recap" class="text-left mt-3 scroll-x"></div>
+            <div class="flex-center gap-2 mt-3 flex-wrap"><button id="misi-again" class="btn btn-primary"><i class="fa-solid fa-rotate-right"></i> Main lagi</button><button id="misi-home" class="btn btn-outline">Kembali</button></div>
+        </div>
+    </main>
+
+    <footer class="glass site-foot">
+        <div class="foot-grid">
+            <div><div class="logo"><i class="fa-solid fa-leaf text-accent"></i> Harmony<span>Digital</span></div><p class="text-muted text-sm mt-1" style="max-width:340px">Platform edukasi interaktif untuk merawat keberagaman dan moderasi beragama di ruang digital. Semua data tersimpan di browser Anda.</p></div>
+            <div><strong>Belajar</strong>
+<a href="../index.html">Beranda</a>
+<a href="edukasi.html">Edukasi</a>
+<a href="quiz.html">Kuis</a>
+<a href="cek-fakta.html">Cek Fakta</a>
+<a href="simulasi.html">Simulasi</a></div>
+            <div><strong>Bermain dan Pantau</strong>
+<a href="misi.html">Misi</a>
+<a href="tantangan.html">Tantangan</a>
+<a href="dashboard.html">Dashboard</a>
+<a href="aspirasi.html">Aspirasi</a></div>
+        </div>
+        <p class="foot-bottom">&copy; 2026 Harmony Digital. Edukasi Moderasi Beragama. Asisten Harmoni memakai AI Claude (opsional) dengan cadangan lokal.</p>
+    </footer>
+    <script src="../assets/js/data.js"></script>
+    <script src="../assets/js/main.js"></script>
+    <script src="../assets/js/misi.js"></script>
+    <script src="../assets/js/ai.js"></script>
+    <script src="../assets/js/fx.js"></script>
+    <script src="../assets/js/chatbot.js"></script>
+    <script src="../assets/js/esports.js"></script>
+    <script src="../assets/js/mobile-nav.js"></script>
+</body>
+</html>

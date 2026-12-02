@@ -1,0 +1,8 @@
+/* Real contextual photos for the fact-check training cases */
+.case-photo-wrap{overflow:hidden;border:1px solid #333;border-radius:10px;background:#101014}
+.case-photo{display:block;width:100%;max-height:360px;object-fit:cover;background:#0b0b0d}
+.case-photo-meta{padding:10px 12px}
+.case-photo-meta p{margin:0 0 6px;color:var(--muted,#a1a1aa);font-size:.78rem;line-height:1.5}
+.case-photo-meta a{font-size:.75rem;color:var(--accent);text-decoration:none}
+.case-photo-meta a:hover{text-decoration:underline}
+@media(max-width:600px){.case-photo{max-height:260px}.case-photo-meta{padding:9px}}

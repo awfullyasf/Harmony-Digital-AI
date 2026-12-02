@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simulasi Kasus | Harmony Digital</title>
+    <meta name="description" content="Harmony Digital: platform edukasi interaktif moderasi beragama di era digital.">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="../assets/css/style.css">
+    <link rel="stylesheet" href="../assets/css/extra.css">
+    <link rel="stylesheet" href="../assets/css/responsive.css">
+    <link rel="stylesheet" href="../assets/css/animations.css">
+    <noscript><style>.loader{display:none} body{opacity:1} .reveal{opacity:1;transform:none}</style></noscript>
+    <link rel="stylesheet" href="../assets/css/esports.css">
+    <link rel="stylesheet" href="../assets/css/mobile-nav.css">
+</head>
+<body data-root="../">
+    <div class="loader" id="loader" role="status" aria-label="Memuat"><div class="l-mark"><i class="fa-solid fa-leaf text-accent"></i></div><div class="logo">Harmony<span>Digital</span></div><div class="l-bar"><i></i></div></div>
+    <div class="blob blob-1"></div>
+    <div class="blob blob-2"></div>
+
+    <nav class="navbar glass" aria-label="Navigasi utama">
+        <a class="logo" href="../index.html"><i class="fa-solid fa-leaf text-accent"></i> Harmony<span>Digital</span></a>
+        <ul class="nav-links">
+            <li><a href="../index.html">Beranda</a></li>
+            <li><a href="edukasi.html">Edukasi</a></li>
+            <li><a href="quiz.html">Kuis</a></li>
+            <li><a href="cek-fakta.html">Cek Fakta</a></li>
+            <li><a href="simulasi.html" class="active">Simulasi</a></li>
+            <li><a href="misi.html">Misi</a></li>
+            <li><a href="tantangan.html">Tantangan</a></li>
+            <li><a href="dashboard.html">Dashboard</a></li>
+            <li><a href="aspirasi.html">Aspirasi</a></li>
+        </ul>
+        <div class="hamburger" id="hamburger" role="button" tabindex="0" aria-label="Menu" aria-expanded="false"><i class="fa-solid fa-bars"></i></div>
+    </nav>
+
+    <main class="container py-5">
+        <div class="text-center mb-4 reveal"><h1 class="text-accent"><i class="fa-solid fa-scale-unbalanced-flip"></i> Simulasi Dilema Digital</h1>
+        <p class="subtitle mt-2">Skenario bercabang: setiap keputusan membawa respons dan konsekuensi yang berbeda.</p></div>
+        <div class="flex-center mb-4 flex-wrap gap-2"><div class="glass-dark p-3 text-center" style="border-radius:12px;min-width:240px"><i class="fa-solid fa-gem text-accent"></i><br><strong class="text-muted">Skor Kebijaksanaan</strong><br><span id="sim-score" style="font-size:2.4rem;font-weight:700;display:inline-block">0</span><br><button id="sim-reset" class="btn btn-small btn-outline mt-1" style="padding:.3rem .8rem;font-size:.75rem">Atur ulang</button></div></div>
+
+        <div id="sim-list-wrap"><div id="sim-list" class="grid-container"></div></div>
+
+        <div id="sim-play" class="glass card p-5 mx-auto hidden" style="max-width:800px">
+            <div class="flex-between mb-1"><h3 id="sim-title" class="text-secondary"></h3><button id="sim-back" class="btn btn-small btn-outline">Keluar</button></div>
+            <div id="sim-path" aria-label="Jalur keputusan"></div>
+            <div id="sim-dialog"></div><div id="sim-choices" class="mt-2"></div><div id="sim-feedback" class="hidden" aria-live="polite"></div>
+        </div>
+
+        <div id="sim-end" class="glass card p-5 mx-auto hidden" style="max-width:800px">
+            <div class="text-center"><i id="end-icon" style="font-size:3rem"></i><h2 id="end-title" class="mt-2"></h2><p id="end-text" class="text-muted"></p><p id="end-score" class="text-accent mt-1"></p></div>
+            <h4 class="mt-4 mb-2">Evaluasi Keputusanmu</h4><div id="end-eval"></div>
+            <div class="flex-center gap-2 mt-3 flex-wrap"><button id="end-again" class="btn btn-primary"><i class="fa-solid fa-rotate-right"></i> Coba jalur lain</button><button id="end-back" class="btn btn-outline">Pilih skenario</button></div>
+        </div>
+    </main>
+
+    <footer class="glass site-foot">
+        <div class="foot-grid">
+            <div><div class="logo"><i class="fa-solid fa-leaf text-accent"></i> Harmony<span>Digital</span></div><p class="text-muted text-sm mt-1" style="max-width:340px">Platform edukasi interaktif untuk merawat keberagaman dan moderasi beragama di ruang digital. Semua data tersimpan di browser Anda.</p></div>
+            <div><strong>Belajar</strong>
+<a href="../index.html">Beranda</a>
+<a href="edukasi.html">Edukasi</a>
+<a href="quiz.html">Kuis</a>
+<a href="cek-fakta.html">Cek Fakta</a>
+<a href="simulasi.html">Simulasi</a></div>
+            <div><strong>Bermain dan Pantau</strong>
+<a href="misi.html">Misi</a>
+<a href="tantangan.html">Tantangan</a>
+<a href="dashboard.html">Dashboard</a>
+<a href="aspirasi.html">Aspirasi</a></div>
+        </div>
+        <p class="foot-bottom">&copy; 2026 Harmony Digital. Edukasi Moderasi Beragama. Asisten Harmoni memakai AI Claude (opsional) dengan cadangan lokal.</p>
+    </footer>
+    <script src="../assets/js/data.js"></script>
+    <script src="../assets/js/main.js"></script>
+    <script src="../assets/js/simulasi.js"></script>
+    <script src="../assets/js/ai.js"></script>
+    <script src="../assets/js/fx.js"></script>
+    <script src="../assets/js/chatbot.js"></script>
+    <script src="../assets/js/esports.js"></script>
+    <script src="../assets/js/mobile-nav.js"></script>
+</body>
+</html>

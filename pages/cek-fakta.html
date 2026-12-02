@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cek Fakta | Harmony Digital</title>
+    <meta name="description" content="Harmony Digital: platform edukasi interaktif moderasi beragama di era digital.">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="../assets/css/style.css">
+    <link rel="stylesheet" href="../assets/css/extra.css">
+    <link rel="stylesheet" href="../assets/css/responsive.css">
+    <link rel="stylesheet" href="../assets/css/animations.css">
+    <noscript><style>.loader{display:none} body{opacity:1} .reveal{opacity:1;transform:none}</style></noscript>
+    <link rel="stylesheet" href="../assets/css/esports.css">
+    <link rel="stylesheet" href="../assets/css/mobile-nav.css">
+    <link rel="stylesheet" href="../assets/css/case-photos.css">
+</head>
+<body data-root="../">
+    <div class="loader" id="loader" role="status" aria-label="Memuat"><div class="l-mark"><i class="fa-solid fa-leaf text-accent"></i></div><div class="logo">Harmony<span>Digital</span></div><div class="l-bar"><i></i></div></div>
+    <div class="blob blob-1"></div>
+    <div class="blob blob-2"></div>
+
+    <nav class="navbar glass" aria-label="Navigasi utama">
+        <a class="logo" href="../index.html"><i class="fa-solid fa-leaf text-accent"></i> Harmony<span>Digital</span></a>
+        <ul class="nav-links">
+            <li><a href="../index.html">Beranda</a></li>
+            <li><a href="edukasi.html">Edukasi</a></li>
+            <li><a href="quiz.html">Kuis</a></li>
+            <li><a href="cek-fakta.html" class="active">Cek Fakta</a></li>
+            <li><a href="simulasi.html">Simulasi</a></li>
+            <li><a href="misi.html">Misi</a></li>
+            <li><a href="tantangan.html">Tantangan</a></li>
+            <li><a href="dashboard.html">Dashboard</a></li>
+            <li><a href="aspirasi.html">Aspirasi</a></li>
+        </ul>
+        <div class="hamburger" id="hamburger" role="button" tabindex="0" aria-label="Menu" aria-expanded="false"><i class="fa-solid fa-bars"></i></div>
+    </nav>
+
+    <main class="container py-5">
+        <div class="reveal"><h1 class="text-center mb-2 text-accent"><i class="fa-solid fa-magnifying-glass"></i> Laboratorium Cek Fakta</h1>
+        <p class="text-center mb-4 subtitle">Latihan menilai klaim: benar, salah, atau perlu diverifikasi. Skenario unggahan adalah ilustrasi edukatif. Foto di bawah merupakan dokumentasi nyata dengan sumber dan tanggal; foto konteks tidak otomatis membuktikan klaim pada unggahan.</p></div>
+
+        <section class="glass card p-5 mb-4 mx-auto reveal" style="max-width:900px">
+            <h2 class="text-secondary border-bottom pb-2 mb-4"><i class="fa-solid fa-clipboard-check"></i> Metode R-U-L-E</h2>
+            <div class="grid-container" style="gap:1.2rem">
+                <div class="glass-dark p-3" style="border-radius:8px"><h4 class="text-accent"><i class="fa-solid fa-r"></i> Reputasi Sumber</h4><p class="text-sm mt-1 text-muted">Apakah akun penyebar jelas kredibilitasnya, atau anonim tanpa identitas?</p></div>
+                <div class="glass-dark p-3" style="border-radius:8px"><h4 class="text-accent"><i class="fa-solid fa-u"></i> URL dan Tanggal</h4><p class="text-sm mt-1 text-muted">Foto atau video lama sering dipakai ulang dengan narasi baru. Cek tanggalnya.</p></div>
+                <div class="glass-dark p-3" style="border-radius:8px"><h4 class="text-accent"><i class="fa-solid fa-l"></i> Lacak Gambar</h4><p class="text-sm mt-1 text-muted">Gunakan pencarian gambar terbalik (misalnya Google Lens) untuk menemukan konteks aslinya.</p></div>
+                <div class="glass-dark p-3" style="border-radius:8px"><h4 class="text-accent"><i class="fa-solid fa-e"></i> Emosi</h4><p class="text-sm mt-1 text-muted">Hoaks dirancang membajak emosi. Judul yang terlalu hiperbolis patut dicurigai.</p></div>
+            </div>
+            <p class="text-sm text-muted mt-3"><i class="fa-solid fa-link"></i> Rujukan pemeriksaan: turnbackhoax.id (Mafindo), cekfakta.com, dan kanal resmi instansi terkait.</p>
+        </section>
+
+        <div class="flex-between flex-wrap gap-2 mb-2 mx-auto" style="max-width:1100px"><div id="case-tabs" class="case-tabs"></div><small id="fact-progress" class="text-muted"></small></div>
+        <div class="bar-track mb-4 mx-auto" style="max-width:1100px"><i id="fact-bar" style="width:0"></i></div>
+        <h2 class="text-center mb-3" id="case-title"></h2>
+        <div class="grid-container align-start" id="case-card">
+            <div class="glass card mock-post p-0 overflow-hidden">
+                <div class="mock-post-header flex-between p-3 glass-dark"><div class="flex-start align-center gap-2"><div id="post-avatar" class="mock-avatar flex-center" style="background:#fff;color:#080808;border-radius:50%;width:45px;height:45px"></div><div><strong id="post-user"></strong><div class="small-text text-muted" id="post-time"></div></div></div></div>
+                <div class="mock-post-content p-4"><p id="post-text" style="font-size:1.05rem;line-height:1.6"></p>
+                    <div id="post-img" class="mock-image mt-3 flex-center text-muted text-center p-2" style="min-height:160px;background:repeating-linear-gradient(45deg,#18181b,#18181b 10px,#080808 10px,#080808 20px);border-radius:8px;border:1px solid #27272a"></div>
+                    <div id="post-stats" class="flex-start gap-4 mt-3 pt-3 border-top text-muted small-text"></div></div>
+            </div>
+            <div class="glass card evaluation-panel">
+                <h3 class="mb-3 text-secondary"><i class="fa-solid fa-microscope"></i> Panel Evaluasi</h3>
+                <p class="mb-3 text-sm text-muted">Menurut analisis Anda, informasi di samping tergolong:</p>
+                <div class="eval-buttons">
+                    <button class="btn btn-outline full-width mb-2 text-left" onclick="evaluateFact('fakta')"><i class="fa-solid fa-circle-check text-success"></i> Fakta Terpercaya</button>
+                    <button class="btn btn-outline full-width mb-2 text-left" onclick="evaluateFact('meragukan')"><i class="fa-solid fa-circle-question text-warning"></i> Perlu Diverifikasi</button>
+                    <button class="btn btn-outline full-width mb-2 text-left" onclick="evaluateFact('hoaks')" style="border-color:var(--danger);color:var(--danger)"><i class="fa-solid fa-circle-xmark"></i> Salah / Hoaks (Laporkan)</button>
+                </div>
+                <div id="eval-result" class="glass-dark p-4 mt-3 hidden" style="border-radius:8px;border-left:4px solid"><h4 id="eval-title" class="mb-2"></h4><div id="eval-desc" class="text-sm" style="line-height:1.6"></div></div>
+            </div>
+        </div>
+        <div class="flex-center gap-2 mt-4"><button id="prev-case" class="btn btn-outline"><i class="fa-solid fa-arrow-left"></i> Kasus sebelumnya</button><button id="next-case" class="btn btn-primary">Kasus berikutnya <i class="fa-solid fa-arrow-right"></i></button></div>
+    </main>
+
+    <footer class="glass site-foot">
+        <div class="foot-grid">
+            <div><div class="logo"><i class="fa-solid fa-leaf text-accent"></i> Harmony<span>Digital</span></div><p class="text-muted text-sm mt-1" style="max-width:340px">Platform edukasi interaktif untuk merawat keberagaman dan moderasi beragama di ruang digital. Semua data tersimpan di browser Anda.</p></div>
+            <div><strong>Belajar</strong>
+<a href="../index.html">Beranda</a>
+<a href="edukasi.html">Edukasi</a>
+<a href="quiz.html">Kuis</a>
+<a href="cek-fakta.html">Cek Fakta</a>
+<a href="simulasi.html">Simulasi</a></div>
+            <div><strong>Bermain dan Pantau</strong>
+<a href="misi.html">Misi</a>
+<a href="tantangan.html">Tantangan</a>
+<a href="dashboard.html">Dashboard</a>
+<a href="aspirasi.html">Aspirasi</a></div>
+        </div>
+        <p class="foot-bottom">&copy; 2026 Harmony Digital. Edukasi Moderasi Beragama. Asisten Harmoni memakai AI Claude (opsional) dengan cadangan lokal.</p>
+    </footer>
+    <script src="../assets/js/data.js"></script>
+    <script src="../assets/js/main.js"></script>
+    <script src="../assets/js/fakta.js"></script>
+    <script src="../assets/js/ai.js"></script>
+    <script src="../assets/js/fx.js"></script>
+    <script src="../assets/js/ai-ui.js"></script>
+    <script src="../assets/js/chatbot.js"></script>
+    <script src="../assets/js/esports.js"></script>
+    <script src="../assets/js/mobile-nav.js"></script>
+</body>
+</html>

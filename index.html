@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Moderasi Beragama | Harmony Digital</title>
+    <meta name="description" content="Harmony Digital: platform edukasi interaktif moderasi beragama di era digital.">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/extra.css">
+    <link rel="stylesheet" href="assets/css/responsive.css">
+    <link rel="stylesheet" href="assets/css/animations.css">
+    <noscript><style>.loader{display:none} body{opacity:1} .reveal{opacity:1;transform:none}</style></noscript>
+    <link rel="stylesheet" href="assets/css/esports.css">
+    <link rel="stylesheet" href="assets/css/mobile-nav.css">
+</head>
+<body data-root="">
+    <div class="loader" id="loader" role="status" aria-label="Memuat"><div class="l-mark"><i class="fa-solid fa-leaf text-accent"></i></div><div class="logo">Harmony<span>Digital</span></div><div class="l-bar"><i></i></div></div>
+    <div class="blob blob-1"></div>
+    <div class="blob blob-2"></div>
+
+    <nav class="navbar glass" aria-label="Navigasi utama">
+        <a class="logo" href="index.html"><i class="fa-solid fa-leaf text-accent"></i> Harmony<span>Digital</span></a>
+        <ul class="nav-links">
+            <li><a href="index.html" class="active">Beranda</a></li>
+            <li><a href="pages/edukasi.html">Edukasi</a></li>
+            <li><a href="pages/quiz.html">Kuis</a></li>
+            <li><a href="pages/cek-fakta.html">Cek Fakta</a></li>
+            <li><a href="pages/simulasi.html">Simulasi</a></li>
+            <li><a href="pages/misi.html">Misi</a></li>
+            <li><a href="pages/tantangan.html">Tantangan</a></li>
+            <li><a href="pages/dashboard.html">Dashboard</a></li>
+            <li><a href="pages/aspirasi.html">Aspirasi</a></li>
+        </ul>
+        <div class="hamburger" id="hamburger" role="button" tabindex="0" aria-label="Menu" aria-expanded="false"><i class="fa-solid fa-bars"></i></div>
+    </nav>
+
+    <header class="hero reveal">
+        <div class="hero-content">
+            <h1>Merawat Keberagaman di Ruang Digital</h1>
+            <p>Pelajari moderasi beragama, lawan hoaks, dan latih keputusan bijak lewat kuis, simulasi, dan misi. Kumpulkan XP, naik level, dan raih achievement.</p>
+            <div class="hero-buttons flex-start" style="gap:1rem">
+                <a href="pages/edukasi.html" class="btn btn-primary"><i class="fa-solid fa-book-open"></i> Mulai Belajar</a>
+                <a href="pages/misi.html" class="btn btn-outline"><i class="fa-solid fa-gamepad"></i> Main Misi Harmoni</a>
+            </div>
+        </div>
+        <div class="hero-3d" id="3d-container" aria-label="Objek 3D interaktif, gerakkan mouse atau klik"></div>
+    </header>
+
+    <div class="ticker" aria-hidden="true"><div class="ticker-track"><span>HARMONY DIGITAL</span><b>✦</b><span>LIVE STANDINGS</span><b>✦</b><span>MISI HARMONI</span><b>✦</b><span>TANTANGAN HARIAN</span><b>✦</b><span>CEK FAKTA</span><b>✦</b><span>HARMONY DIGITAL</span><b>✦</b><span>LIVE STANDINGS</span><b>✦</b><span>MISI HARMONI</span><b>✦</b><span>TANTANGAN HARIAN</span><b>✦</b><span>CEK FAKTA</span><b>✦</b></div></div>
+    <section class="stat-grid" aria-label="Statistik website">
+        <div class="glass stat reveal"><strong id="st-materi" data-count="20">0</strong><span>Materi</span></div>
+        <div class="glass stat reveal"><strong id="st-kuis" data-count="20">0</strong><span>Soal kuis</span></div>
+        <div class="glass stat reveal"><strong id="st-fakta" data-count="6">0</strong><span>Kasus cek fakta</span></div>
+        <div class="glass stat reveal"><strong id="st-misi" data-count="8">0</strong><span>Misi dan simulasi</span></div>
+    </section>
+
+    <section class="section arena" id="arena">
+        <div class="arena-head text-center reveal"><span class="tag">// ARENA</span><h2>Arena Harmoni</h2><p class="text-muted">Pilih pertandingan. Kumpulkan XP. Naik peringkat.</p></div>
+        <div class="pulse reveal"><div><small>SEASON STATUS</small><strong><i class="live-dot"></i>Active</strong></div><div><small>CURRENT LEADER</small><strong id="pl-lead" style="font-size:1rem">-</strong></div><div><small>LATEST ACTIVITY</small><strong id="pl-last" style="font-size:1rem">-</strong></div></div>
+        <div class="grid-container">
+            <div class="card glass interactive-card match-card reveal"><span class="live">LIVE</span><h3>Kuis Arena</h3><p class="text-muted text-sm mt-1">Soal diacak dengan timer dan pembahasan.</p><div class="mc-stat"><strong data-count="20">0</strong><span>Soal</span></div><a href="pages/quiz.html" class="btn btn-small btn-primary">Masuk Arena</a></div>
+            <div class="card glass interactive-card match-card reveal"><span class="live">LIVE</span><h3>Misi Harmoni</h3><p class="text-muted text-sm mt-1">Misi bertingkat dari mudah sampai sulit.</p><div class="mc-stat"><strong data-count="5">0</strong><span>Misi</span></div><a href="pages/misi.html" class="btn btn-small btn-primary">Main Misi</a></div>
+            <div class="card glass interactive-card match-card reveal"><span class="live">LIVE</span><h3>Tantangan Harian</h3><p class="text-muted text-sm mt-1">Pertanyaan baru setiap hari, bonus XP.</p><div class="mc-stat"><strong data-count="5">0</strong><span>Soal / hari</span></div><a href="pages/tantangan.html" class="btn btn-small btn-primary">Ambil Tantangan</a></div>
+        </div>
+        <div class="glass standings reveal"><div class="st-head"><i class="live-dot"></i>Live Standings<small>Progres Anda, tersimpan di perangkat</small></div><ol id="st-rows" aria-live="off"></ol></div>
+    </section>
+
+    <section class="section mx" id="exp" aria-label="Alur belajar">
+        <div class="mx-pin"><div class="mx-bar"><i></i></div>
+            <div class="mx-steps">
+                <article class="mx-s on"><small>01 / 03 · BACA</small><h2>Baca dulu. Percaya belakangan.</h2><p class="text-muted">Pelajari konteks sebelum menilai. Materi melatih sikap yang seimbang.</p></article>
+                <article class="mx-s"><small>02 / 03 · UJI</small><h2>Latih keputusan di bawah tekanan.</h2><p class="text-muted">Kuis, misi, dan simulasi menguji pilihanmu. Tiap jawaban punya konsekuensi.</p></article>
+                <article class="mx-s"><small>03 / 03 · HASIL</small><h2>Setiap aksi membentuk peringkat.</h2><p class="text-muted">XP, level, dan achievement terkumpul. Lihat posisimu di Live Standings.</p></article>
+            </div><div class="mx-num" aria-hidden="true">01</div></div>
+    </section>
+
+    <section class="section">
+        <div class="text-center mb-4 reveal"><h2 class="text-accent">Fitur Utama Platform</h2><p class="text-muted">Pilih modul yang ingin Anda jelajahi hari ini.</p></div>
+        <div class="grid-container">
+            <div class="card glass interactive-card reveal"><div class="card-icon"><i class="fa-solid fa-book-reader text-secondary"></i></div><h3>Edukasi Moderasi</h3><p class="text-muted text-sm mt-1">Perpustakaan materi dengan kategori, pencarian, bookmark, dan progres membaca.</p><a href="pages/edukasi.html" class="btn btn-small btn-outline mt-2">Pelajari</a></div>
+            <div class="card glass interactive-card reveal"><div class="card-icon"><i class="fa-solid fa-medal text-warning"></i></div><h3>Kuis dan Sertifikat</h3><p class="text-muted text-sm mt-1">Soal diacak, ada timer, pembahasan, riwayat skor, dan sertifikat PNG.</p><a href="pages/quiz.html" class="btn btn-small btn-outline mt-2">Mulai Kuis</a></div>
+            <div class="card glass interactive-card reveal"><div class="card-icon"><i class="fa-solid fa-magnifying-glass-chart text-accent"></i></div><h3>Cek Fakta</h3><p class="text-muted text-sm mt-1">Enam kasus informasi digital dengan metode R-U-L-E.</p><a href="pages/cek-fakta.html" class="btn btn-small btn-outline mt-2">Cek Sekarang</a></div>
+            <div class="card glass interactive-card reveal"><div class="card-icon"><i class="fa-solid fa-scale-balanced text-success"></i></div><h3>Simulasi Bercabang</h3><p class="text-muted text-sm mt-1">Setiap keputusan membawa konsekuensi dan jalan cerita berbeda.</p><a href="pages/simulasi.html" class="btn btn-small btn-outline mt-2">Simulasi</a></div>
+            <div class="card glass interactive-card reveal"><div class="card-icon"><i class="fa-solid fa-dove text-secondary"></i></div><h3>Misi Harmoni</h3><p class="text-muted text-sm mt-1">Lima misi bertingkat dari mudah sampai sulit di kehidupan digital.</p><a href="pages/misi.html" class="btn btn-small btn-outline mt-2">Main Misi</a></div>
+            <div class="card glass interactive-card reveal"><div class="card-icon"><i class="fa-solid fa-calendar-check text-warning"></i></div><h3>Tantangan Harian</h3><p class="text-muted text-sm mt-1">Lima pertanyaan baru setiap hari dengan bonus XP.</p><a href="pages/tantangan.html" class="btn btn-small btn-outline mt-2">Ambil Tantangan</a></div>
+            <div class="card glass interactive-card reveal"><div class="card-icon"><i class="fa-solid fa-chart-line text-accent"></i></div><h3>Dashboard</h3><p class="text-muted text-sm mt-1">Pantau XP, level, progres, riwayat kuis, dan achievement.</p><a href="pages/dashboard.html" class="btn btn-small btn-outline mt-2">Buka Dashboard</a></div>
+            <div class="card glass interactive-card reveal"><div class="card-icon"><i class="fa-solid fa-comments text-success"></i></div><h3>Papan Aspirasi</h3><p class="text-muted text-sm mt-1">Bagikan cerita toleransi. Data hanya di perangkat Anda.</p><a href="pages/aspirasi.html" class="btn btn-small btn-outline mt-2">Tulis Cerita</a></div>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="text-center mb-4 reveal"><h2 class="text-accent">Mengapa Moderasi Beragama Penting?</h2></div>
+        <div class="grid-container">
+            <div class="glass card benefit reveal"><i class="fa-solid fa-handshake"></i><div><h4>Menjaga kerukunan</h4><p class="text-muted text-sm">Sikap seimbang mencegah konflik antarkelompok tumbuh dari kesalahpahaman.</p></div></div>
+            <div class="glass card benefit reveal"><i class="fa-solid fa-shield-virus"></i><div><h4>Penangkal hoaks</h4><p class="text-muted text-sm">Cara beragama yang tenang membuat kita tidak mudah terprovokasi informasi palsu.</p></div></div>
+            <div class="glass card benefit reveal"><i class="fa-solid fa-earth-asia"></i><div><h4>Menghargai keberagaman</h4><p class="text-muted text-sm">Perbedaan agama dan budaya menjadi kekayaan bangsa, bukan ancaman.</p></div></div>
+            <div class="glass card benefit reveal"><i class="fa-solid fa-comments"></i><div><h4>Ruang digital sehat</h4><p class="text-muted text-sm">Komentar santun dan dialog terbuka membuat media sosial lebih aman.</p></div></div>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="glass card reveal"><h3 class="mb-2 text-secondary"><i class="fa-solid fa-trophy"></i> Pencapaian Anda</h3><div id="home-badges" class="flex-start align-center flex-wrap" style="gap:.8rem; justify-content:flex-start"></div></div>
+    </section>
+
+    <section class="section">
+        <div class="glass cta-band reveal"><h2>Siap menjadi Duta Harmoni?</h2><p class="text-muted mt-1 mb-3">Mulai dari satu materi. Setiap langkah memberi XP.</p><a href="pages/edukasi.html" class="btn btn-primary pulse-btn"><i class="fa-solid fa-rocket"></i> Mulai Belajar Sekarang</a></div>
+    </section>
+
+    <footer class="glass site-foot">
+        <div class="foot-grid">
+            <div><div class="logo"><i class="fa-solid fa-leaf text-accent"></i> Harmony<span>Digital</span></div><p class="text-muted text-sm mt-1" style="max-width:340px">Platform edukasi interaktif untuk merawat keberagaman dan moderasi beragama di ruang digital. Semua data tersimpan di browser Anda.</p></div>
+            <div><strong>Belajar</strong>
+<a href="index.html">Beranda</a>
+<a href="pages/edukasi.html">Edukasi</a>
+<a href="pages/quiz.html">Kuis</a>
+<a href="pages/cek-fakta.html">Cek Fakta</a>
+<a href="pages/simulasi.html">Simulasi</a></div>
+            <div><strong>Bermain dan Pantau</strong>
+<a href="pages/misi.html">Misi</a>
+<a href="pages/tantangan.html">Tantangan</a>
+<a href="pages/dashboard.html">Dashboard</a>
+<a href="pages/aspirasi.html">Aspirasi</a></div>
+        </div>
+        <p class="foot-bottom">&copy; 2026 Harmony Digital. Edukasi Moderasi Beragama. Asisten Harmoni menggunakan Gemini AI melalui server website.</p>
+    </footer>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="assets/js/data.js"></script>
+    <script src="assets/js/main.js"></script>
+    <script src="assets/js/home.js"></script>
+    <script src="assets/js/ai.js"></script>
+    <script src="assets/js/fx.js"></script>
+    <script src="assets/js/chatbot.js"></script>
+    <script src="assets/js/esports.js"></script>
+    <script src="assets/js/mobile-nav.js"></script>
+</body>
+</html>

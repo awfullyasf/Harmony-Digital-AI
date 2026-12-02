@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Papan Aspirasi | Harmony Digital</title>
+    <meta name="description" content="Harmony Digital: platform edukasi interaktif moderasi beragama di era digital.">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="../assets/css/style.css">
+    <link rel="stylesheet" href="../assets/css/extra.css">
+    <link rel="stylesheet" href="../assets/css/responsive.css">
+    <link rel="stylesheet" href="../assets/css/animations.css">
+    <noscript><style>.loader{display:none} body{opacity:1} .reveal{opacity:1;transform:none}</style></noscript>
+    <link rel="stylesheet" href="../assets/css/esports.css">
+    <link rel="stylesheet" href="../assets/css/mobile-nav.css">
+</head>
+<body data-root="../">
+    <div class="loader" id="loader" role="status" aria-label="Memuat"><div class="l-mark"><i class="fa-solid fa-leaf text-accent"></i></div><div class="logo">Harmony<span>Digital</span></div><div class="l-bar"><i></i></div></div>
+    <div class="blob blob-1"></div>
+    <div class="blob blob-2"></div>
+
+    <nav class="navbar glass" aria-label="Navigasi utama">
+        <a class="logo" href="../index.html"><i class="fa-solid fa-leaf text-accent"></i> Harmony<span>Digital</span></a>
+        <ul class="nav-links">
+            <li><a href="../index.html">Beranda</a></li>
+            <li><a href="edukasi.html">Edukasi</a></li>
+            <li><a href="quiz.html">Kuis</a></li>
+            <li><a href="cek-fakta.html">Cek Fakta</a></li>
+            <li><a href="simulasi.html">Simulasi</a></li>
+            <li><a href="misi.html">Misi</a></li>
+            <li><a href="tantangan.html">Tantangan</a></li>
+            <li><a href="dashboard.html">Dashboard</a></li>
+            <li><a href="aspirasi.html" class="active">Aspirasi</a></li>
+        </ul>
+        <div class="hamburger" id="hamburger" role="button" tabindex="0" aria-label="Menu" aria-expanded="false"><i class="fa-solid fa-bars"></i></div>
+    </nav>
+
+    <main class="container py-5">
+        <div class="text-center mb-5 reveal"><h1 class="text-accent"><i class="fa-solid fa-comments"></i> Papan Aspirasi Lokal</h1>
+        <p class="subtitle mt-2">Bagikan pengalaman Anda merawat toleransi.<br><small class="text-warning"><i class="fa-solid fa-shield-halved"></i> Privasi aman: data hanya disimpan di browser perangkat Anda.</small></p></div>
+        <div class="grid-container align-start">
+            <div class="glass card interactive-card">
+                <h3 class="mb-4 text-secondary"><i class="fa-solid fa-pen-nib"></i> Tulis Cerita Anda</h3>
+                <form id="aspirasi-form">
+                    <div class="form-group"><label class="text-sm text-muted" for="nama"><i class="fa-solid fa-user"></i> Nama Samaran / Inisial</label><input type="text" id="nama" class="form-control mt-1" placeholder="Misal: Warga Cyber" maxlength="30"></div>
+                    <div class="form-group mt-3"><label class="text-sm text-muted" for="kategori"><i class="fa-solid fa-tag"></i> Topik Cerita</label><select id="kategori" class="form-control mt-1"><option value="Pengalaman Toleransi">Pengalaman Toleransi</option><option value="Melawan Hoaks">Melawan Hoaks</option><option value="Saran Platform">Saran Platform</option></select></div>
+                    <div class="form-group mt-3"><label class="text-sm text-muted" for="pesan"><i class="fa-solid fa-align-left"></i> Pesan Singkat (maks. 300 huruf)</label><textarea id="pesan" class="form-control mt-1" rows="4" required maxlength="300" placeholder="Suatu hari saat saya sedang main sosmed..."></textarea></div>
+                    <button type="submit" class="btn btn-primary full-width mt-4"><i class="fa-solid fa-paper-plane"></i> Publikasikan ke Papan Lokal</button>
+                </form>
+                <div class="mt-4 pt-3 border-top text-center"><button id="clear-data-btn" class="btn btn-outline" style="border-color:#a1a1aa;color:#e4e4e7;font-size:.8rem;padding:.5rem 1rem"><i class="fa-solid fa-trash-can"></i> Bersihkan Semua Cerita</button></div>
+            </div>
+            <div class="glass card">
+                <div class="flex-between border-bottom pb-3 mb-4"><h3 class="text-secondary"><i class="fa-solid fa-list"></i> Linimasa Cerita</h3><span class="badge-pill bg-accent text-dark" style="font-size:.8rem" id="count-badge">0 Cerita</span></div>
+                <div id="aspirasi-list" style="max-height:500px;overflow-y:auto;padding-right:10px"></div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="glass site-foot">
+        <div class="foot-grid">
+            <div><div class="logo"><i class="fa-solid fa-leaf text-accent"></i> Harmony<span>Digital</span></div><p class="text-muted text-sm mt-1" style="max-width:340px">Platform edukasi interaktif untuk merawat keberagaman dan moderasi beragama di ruang digital. Semua data tersimpan di browser Anda.</p></div>
+            <div><strong>Belajar</strong>
+<a href="../index.html">Beranda</a>
+<a href="edukasi.html">Edukasi</a>
+<a href="quiz.html">Kuis</a>
+<a href="cek-fakta.html">Cek Fakta</a>
+<a href="simulasi.html">Simulasi</a></div>
+            <div><strong>Bermain dan Pantau</strong>
+<a href="misi.html">Misi</a>
+<a href="tantangan.html">Tantangan</a>
+<a href="dashboard.html">Dashboard</a>
+<a href="aspirasi.html">Aspirasi</a></div>
+        </div>
+        <p class="foot-bottom">&copy; 2026 Harmony Digital. Edukasi Moderasi Beragama. Asisten Harmoni memakai AI Claude (opsional) dengan cadangan lokal.</p>
+    </footer>
+    <script src="../assets/js/data.js"></script>
+    <script src="../assets/js/main.js"></script>
+    <script src="../assets/js/aspirasi.js"></script>
+    <script src="../assets/js/ai.js"></script>
+    <script src="../assets/js/fx.js"></script>
+    <script src="../assets/js/chatbot.js"></script>
+    <script src="../assets/js/esports.js"></script>
+    <script src="../assets/js/mobile-nav.js"></script>
+</body>
+</html>

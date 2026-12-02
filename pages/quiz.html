@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kuis Moderasi | Harmony Digital</title>
+    <meta name="description" content="Harmony Digital: platform edukasi interaktif moderasi beragama di era digital.">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="../assets/css/style.css">
+    <link rel="stylesheet" href="../assets/css/extra.css">
+    <link rel="stylesheet" href="../assets/css/responsive.css">
+    <link rel="stylesheet" href="../assets/css/animations.css">
+    <noscript><style>.loader{display:none} body{opacity:1} .reveal{opacity:1;transform:none}</style></noscript>
+    <link rel="stylesheet" href="../assets/css/esports.css">
+    <link rel="stylesheet" href="../assets/css/mobile-nav.css">
+</head>
+<body data-root="../">
+    <div class="loader" id="loader" role="status" aria-label="Memuat"><div class="l-mark"><i class="fa-solid fa-leaf text-accent"></i></div><div class="logo">Harmony<span>Digital</span></div><div class="l-bar"><i></i></div></div>
+    <div class="blob blob-1"></div>
+    <div class="blob blob-2"></div>
+
+    <nav class="navbar glass" aria-label="Navigasi utama">
+        <a class="logo" href="../index.html"><i class="fa-solid fa-leaf text-accent"></i> Harmony<span>Digital</span></a>
+        <ul class="nav-links">
+            <li><a href="../index.html">Beranda</a></li>
+            <li><a href="edukasi.html">Edukasi</a></li>
+            <li><a href="quiz.html" class="active">Kuis</a></li>
+            <li><a href="cek-fakta.html">Cek Fakta</a></li>
+            <li><a href="simulasi.html">Simulasi</a></li>
+            <li><a href="misi.html">Misi</a></li>
+            <li><a href="tantangan.html">Tantangan</a></li>
+            <li><a href="dashboard.html">Dashboard</a></li>
+            <li><a href="aspirasi.html">Aspirasi</a></li>
+        </ul>
+        <div class="hamburger" id="hamburger" role="button" tabindex="0" aria-label="Menu" aria-expanded="false"><i class="fa-solid fa-bars"></i></div>
+    </nav>
+
+    <main class="container py-5">
+        <div class="quiz-header text-center mb-4 reveal"><h1 class="text-accent"><i class="fa-solid fa-clipboard-question"></i> Evaluasi Digital</h1>
+        <p>10 soal acak dari bank soal, dengan timer dan pembahasan di setiap jawaban.</p>
+        <div id="best-score-display" class="glass-dark p-2 mt-2" style="display:inline-block;border-radius:8px"></div></div>
+
+        <div id="quiz-intro" class="glass card text-center p-5 mx-auto" style="max-width:640px">
+            <i class="fa-solid fa-stopwatch text-secondary mb-3" style="font-size:3rem"></i>
+            <h2>Siap untuk mulai?</h2>
+            <p class="text-muted mt-2">Waktu maksimal 5 menit. Setiap jawaban langsung dibahas. Skor 80 ke atas membuka sertifikat digital.</p>
+            <button id="start-btn" class="btn btn-primary mt-4 pulse-btn"><i class="fa-solid fa-rocket"></i> Mulai Kuis</button>
+            <div class="text-left mt-4"><h4 class="mb-1"><i class="fa-solid fa-clock-rotate-left text-accent"></i> Riwayat Skor</h4><div id="history-list"></div></div>
+        </div>
+
+        <div id="quiz-container" class="glass card p-5 mx-auto hidden" style="max-width:800px">
+            <div class="quiz-info flex-between mb-3 border-bottom pb-2"><strong id="question-tracker" class="text-accent"></strong><span id="timer" class="text-warning font-mono"><i class="fa-regular fa-clock"></i> 05:00</span></div>
+            <div class="progress-bar mb-4"><div id="progress" class="progress-fill"></div></div>
+            <div id="qa"><h3 id="question-text" class="mb-4" style="line-height:1.5"></h3><div id="options-container" class="mb-2"></div><div id="quiz-feedback" class="hidden" aria-live="polite"></div></div>
+            <div class="quiz-controls flex-between mt-4 border-top pt-3">
+                <button id="prev-btn" class="btn btn-outline" disabled><i class="fa-solid fa-arrow-left"></i> Sebelumnya</button>
+                <button id="next-btn" class="btn btn-primary" disabled>Berikutnya <i class="fa-solid fa-arrow-right"></i></button>
+                <button id="submit-btn" class="btn btn-accent hidden" disabled><i class="fa-solid fa-check-double"></i> Lihat Hasil</button>
+            </div>
+        </div>
+
+        <div id="result-container" class="glass card p-5 text-center mx-auto hidden" style="max-width:800px">
+            <h2><i class="fa-solid fa-ranking-star text-warning"></i> Hasil Evaluasi</h2>
+            <div id="score-ring" class="my-4"></div>
+            <h3 id="score-category" class="mb-1 text-accent"></h3><p id="score-summary" class="text-muted"></p><p id="xp-note" class="text-warning text-sm mt-1"></p>
+            <div class="mt-3"><button id="download-cert-btn" class="btn btn-success hidden pulse-btn"><i class="fa-solid fa-certificate"></i> Unduh Sertifikat (PNG)</button></div>
+            <canvas id="cert-canvas" width="800" height="600" style="display:none"></canvas>
+            <div class="mt-4 text-left"><h4 class="mb-1"><i class="fa-solid fa-clock-rotate-left text-accent"></i> Riwayat Skor</h4><div id="result-history"></div></div>
+            <div class="mt-4 text-left glass-dark p-4" style="max-height:400px;overflow-y:auto;border-radius:8px"><h4 class="mb-3 border-bottom pb-2"><i class="fa-solid fa-list-check"></i> Pembahasan Lengkap</h4><div id="review-container"></div></div>
+            <div class="mt-4"><button id="restart-btn" class="btn btn-outline"><i class="fa-solid fa-rotate-right"></i> Ulangi Kuis</button></div>
+        </div>
+    </main>
+
+    <footer class="glass site-foot">
+        <div class="foot-grid">
+            <div><div class="logo"><i class="fa-solid fa-leaf text-accent"></i> Harmony<span>Digital</span></div><p class="text-muted text-sm mt-1" style="max-width:340px">Platform edukasi interaktif untuk merawat keberagaman dan moderasi beragama di ruang digital. Semua data tersimpan di browser Anda.</p></div>
+            <div><strong>Belajar</strong>
+<a href="../index.html">Beranda</a>
+<a href="edukasi.html">Edukasi</a>
+<a href="quiz.html">Kuis</a>
+<a href="cek-fakta.html">Cek Fakta</a>
+<a href="simulasi.html">Simulasi</a></div>
+            <div><strong>Bermain dan Pantau</strong>
+<a href="misi.html">Misi</a>
+<a href="tantangan.html">Tantangan</a>
+<a href="dashboard.html">Dashboard</a>
+<a href="aspirasi.html">Aspirasi</a></div>
+        </div>
+        <p class="foot-bottom">&copy; 2026 Harmony Digital. Edukasi Moderasi Beragama. Asisten Harmoni memakai AI Claude (opsional) dengan cadangan lokal.</p>
+    </footer>
+    <script src="../assets/js/data.js"></script>
+    <script src="../assets/js/main.js"></script>
+    <script src="../assets/js/quiz.js"></script>
+    <script src="../assets/js/ai.js"></script>
+    <script src="../assets/js/fx.js"></script>
+    <script src="../assets/js/chatbot.js"></script>
+    <script src="../assets/js/esports.js"></script>
+    <script src="../assets/js/mobile-nav.js"></script>
+</body>
+</html>

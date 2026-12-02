@@ -1,0 +1,22 @@
+# Secrets and environment files
+.env
+.env.*
+!.env.example
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.log
+
+# Local tooling / OS
+.DS_Store
+.vscode/
+.idea/
+
+# Private keys / credentials
+*.pem
+*.key
+service-account*.json
